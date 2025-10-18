@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  rust:
+    image: rust:latest
+    container_name: rust-dev
+    working_dir: /home/rust/src
+    volumes:
+      - ./:/home/rust/src
+    tty: true
+    stdin_open: true
+    command: tail -f /dev/null
